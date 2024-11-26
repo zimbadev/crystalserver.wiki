@@ -39,27 +39,26 @@ g++-12 --version
 Install vcpkg
 
 ```
+sudo apt install acl
 cd ~
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 ./bootstrap-vcpkg.sh
-cd ..
+cd ~
 ```
 
 ## 2. Download the source code
 
 ```
 git clone --depth 1 https://github.com/jprzimba/crystalserver.git
+sudo setfacl -R -m g:www-data:rx /home/$USER/
+sudo setfacl -R -m g:www-data:rx /home/$USER/crystalserver
+sudo chmod -R 775 crystalserver
 cd crystalserver
+mv config.lua.dist config.lua
 ```
 
-## 3. Checkout nightly branch (optional)
-
-```
-git checkout main
-```
-
-## 4. Folder structure
+## 3. Folder structure
 
 ```
 .
@@ -75,8 +74,9 @@ cmake -DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake .. --prese
 cmake --build linux-release
 ```
 
-> -- Running vcpkg install 
-
-**This step will take a long time on the first run, as it needs to download and install all the dependencies, so be patient!**
-
----
+```
+cd ~
+cd crystalserver
+cp -r build/linux-release/bin/crystalserver.
+sudo chmod +x crystalserver
+```
