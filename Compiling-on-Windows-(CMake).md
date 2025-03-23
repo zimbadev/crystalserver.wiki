@@ -45,7 +45,7 @@ git clone --recursive https://github.com/jprzimba/crystalserver.git
    
 2. Wait for **Visual Studio** to load the project. It will automatically install the required libraries and generate the CMake cache. (Be patient, as the first cache generation may take a few minutes).
 
-3. Once the CMake cache is successfully generated, you can compile the server by going to the **Build** menu and selecting **Build All**.
+3. Once the CMake cache is successfully generated, goto the top and check **Local Mahine**, **windows-release** and **crystalserver.exe (bin\crystalserver.exe)**, then you can compile the server by going to the **Build** menu and selecting **Build All**.
 ---
 
 ## 5. Build the Project (Solution File .sln)
