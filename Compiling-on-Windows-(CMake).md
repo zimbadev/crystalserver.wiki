@@ -39,12 +39,18 @@ cd C:\
 git clone --recursive https://github.com/jprzimba/crystalserver.git
 ```
 
-## 4. Build the Project
+## 4. Build the Project (Open Local Folder)
 
 1. Open **Visual Studio**. In the **Get started** section, select **Open a local folder** and open the server's main folder.
    
 2. Wait for **Visual Studio** to load the project. It will automatically install the required libraries and generate the CMake cache. (Be patient, as the first cache generation may take a few minutes).
 
 3. Once the CMake cache is successfully generated, you can compile the server by going to the **Build** menu and selecting **Build All**.
+---
 
+## 5. Build the Project (Solution File .sln)
+
+1.Goto project folder find the golder **vcproj** and open file crystalserver.sln.
+   
+2. Wait for **Visual Studio** to load the project. On the right side, in the **Solution Explorer**, right-click on **crystalserver** and click on **Build** or  **Build All**.
 ---
