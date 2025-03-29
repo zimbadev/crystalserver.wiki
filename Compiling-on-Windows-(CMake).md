@@ -50,7 +50,7 @@ git clone --recursive https://github.com/jprzimba/crystalserver.git
 
 ## 5. Build the Project (Solution File .sln)
 
-1.Goto project folder find the golder **vcproj** and open file crystalserver.sln.
+1.Goto project folder find the folder **vcproj** and open file crystalserver.sln.
    
 2. Wait for **Visual Studio** to load the project. On the right side, in the **Solution Explorer**, right-click on **crystalserver** and click on **Build** or  **Build All**.
 ---
