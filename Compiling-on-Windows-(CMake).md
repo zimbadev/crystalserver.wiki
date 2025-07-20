@@ -36,7 +36,7 @@ Run the following command to clone the source code:
 
 ```powershell
 cd C:\
-git clone --recursive https://github.com/jprzimba/crystalserver.git
+git clone --recursive https://github.com/zimbadev/crystalserver.git
 ```
 
 ## 4. Build the Project (Open Local Folder)
