@@ -50,7 +50,7 @@ cd ~
 ## 2. Download the source code
 
 ```
-git clone --depth 1 https://github.com/jprzimba/crystalserver.git
+git clone --depth 1 https://github.com/zimbadev/crystalserver.git
 sudo setfacl -R -m g:www-data:rx /home/$USER/
 sudo setfacl -R -m g:www-data:rx /home/$USER/crystalserver
 sudo chmod -R 775 crystalserver
