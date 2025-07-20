@@ -17,7 +17,7 @@ Before diving into the project, make sure you have the following software instal
 
 ---
 
-## **3. Compiling the Project**
+## **2. Compiling the Project**
 
 For detailed instructions on compiling the project, refer to the official guides below based on your operating system:
 
@@ -28,7 +28,7 @@ These guides provide step-by-step instructions to set up your environment and co
 
 ---
 
-## **4. Collaborating Effectively**
+## **3. Collaborating Effectively**
 
 To ensure your contributions align with the project’s standards and goals, keep the following points in mind:
 
@@ -62,7 +62,7 @@ To ensure your contributions align with the project’s standards and goals, kee
 
 ---
 
-## **5. Additional Tips**
+## **4. Additional Tips**
 
 - **Stay Updated**: Regularly pull the latest changes from the `main` branch to avoid merge conflicts.
 - **Debugging**: Use Visual Studio’s powerful debugging tools to identify and resolve issues efficiently.
