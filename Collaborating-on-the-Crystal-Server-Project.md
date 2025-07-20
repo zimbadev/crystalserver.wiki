@@ -17,7 +17,20 @@ Before diving into the project, make sure you have the following software instal
 
 ---
 
-## **2. Compiling the Project**
+## **2. Cloning the Source Code**
+
+Run the following command to clone the Crystal Server repository:
+
+```powershell
+cd C:\
+git clone --recursive https://github.com/zimbadev/crystalserver.git
+```
+
+This will download the source code and all its dependencies.
+
+---
+
+## **3. Compiling the Project**
 
 For detailed instructions on compiling the project, refer to the official guides below based on your operating system:
 
@@ -28,7 +41,7 @@ These guides provide step-by-step instructions to set up your environment and co
 
 ---
 
-## **3. Collaborating Effectively**
+## **4. Collaborating Effectively**
 
 To ensure your contributions align with the project’s standards and goals, keep the following points in mind:
 
@@ -62,7 +75,15 @@ To ensure your contributions align with the project’s standards and goals, kee
 
 ---
 
-## **4. Additional Tips**
+## **5. Important Points of Attention**
+
+### **GitHub Actions Permissions**
+- Before committing your changes, ensure that you have granted **read and write permissions** to the GitHub Actions workflows in the cloned repository. This is crucial for the CI/CD pipeline to function correctly and for automated builds, tests, and deployments to execute without issues.
+  - To do this, go to the repository settings on GitHub → Navigate to **Actions** → Ensure the appropriate permissions are enabled under the **Workflow permissions** section.
+
+---
+
+## **6. Additional Tips**
 
 - **Stay Updated**: Regularly pull the latest changes from the `main` branch to avoid merge conflicts.
 - **Debugging**: Use Visual Studio’s powerful debugging tools to identify and resolve issues efficiently.
