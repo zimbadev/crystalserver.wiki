@@ -44,6 +44,7 @@ cd ~
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 ./bootstrap-vcpkg.sh
+./vcpkg install --triplet x64-linux-release 
 cd ~
 ```
 
