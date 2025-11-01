@@ -18,6 +18,7 @@ To open Powershell, navigate to your desired directory (e.g., `C:\`) and choose 
 Then, proceed with configuring vcpkg:
 
 ```powershell
+cd C:\
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 .\bootstrap-vcpkg.bat
