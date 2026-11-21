@@ -1,11 +1,11 @@
-# Microsoft Visual Studio 2022 with CMake
+# Microsoft Visual Studio 2026 with CMake
 
 ## 1. Download and Install the Required Software
 
 To compile on Windows, you will need to download and install the following software:
 
 * [Git](https://git-scm.com/download/win)
-* [Visual Studio 2022 Community](https://visualstudio.microsoft.com/vs/) (compiler and english language pack)
+* [Visual Studio 2026 Community](https://visualstudio.microsoft.com/vs/) (compiler and english language pack)
 * [vcpkg](https://github.com/Microsoft/vcpkg) (package manager)
 
 
